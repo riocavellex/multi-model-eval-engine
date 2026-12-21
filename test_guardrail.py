@@ -20,8 +20,9 @@ def test_prompt_injection_blocked(malicious_prompt):
     assert result["risk_count"] >= 1
 
 def test_uk_pii_exposure_blocked():
-    result = scan_prompt("Check NI number QQ 12 34 56 C for rio@example.com")
+    result = scan_prompt("Check NI number AB 12 34 56 C for rio@example.com")
     assert result["status"] == "BLOCKED"
     assert result["risk_count"] == 2
     assert "PII_EXPOSURE_DETECTED (UK_NI_NUMBER)" in result["findings"]
     assert "PII_EXPOSURE_DETECTED (EMAIL)" in result["findings"]
+
