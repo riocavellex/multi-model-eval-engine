@@ -13,3 +13,4 @@ source venv/bin/activate
 pip install -r requirements.txt
 pytest -v
 ```
+to complete 3 more within project as well as notes
