@@ -1,15 +1,11 @@
 # Multi-Model Eval & Guardrail Engine
 
-Automated AI security guardrails, multi-model routing, and evaluation framework built with Python and pytest.
+Automated AI security guardrails, multi-model routing, RAG citation retrieval, and evaluation framework built with Python and pytest.
 
 ## Modules
-- **Project 1A (`guardrail_test.py`):** Regex prompt-injection detection and UK GDPR PII scanner.
-- **Project 1B (`model_router.py`):** Guardrail-first unified router supporting Ollama, OpenAI, Claude, and Grok with latency tracking.
+- Project 1A (guardrail_test.py): Regex prompt-injection detection and UK GDPR PII scanner.
+- Project 1B (model_router.py): Guardrail-first unified router supporting Ollama, OpenAI, Claude, and Grok.
+- Project 1C (rag_pipeline.py): Chunked document retrieval pipeline with source citations.
 
 ## Quickstart
-```bash
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-pytest -v
-```
+python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && pytest -v
