@@ -9,3 +9,8 @@ Automated AI security guardrails, multi-model routing, RAG citation retrieval, a
 
 ## Quickstart
 python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && pytest -v
+
+
+1. Block prompt injections & UK PII (guardrail_test.py)
+2. Route prompts safely to Ollama, OpenAI, Claude, or Grok (model_router.py)
+3. Retrieve cited policy chunks (rag_pipeline.py)
