@@ -16,3 +16,4 @@ python3 -m venv venv && source venv/bin/activate && pip install -r requirements.
 3. Retrieve cited policy chunks (rag_pipeline.py)
 
 to all be completed by 2027 
+:))))) NEED TO DO 
